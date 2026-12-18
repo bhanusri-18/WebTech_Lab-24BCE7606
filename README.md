@@ -4,3 +4,7 @@
 ### Lab 1 Live Links
 * [Lab Question 1 - My First Webpage](lab1/index.html)
 * [Lab Question 2 - Student Information Form](lab1/form.html)
+<img width="779" height="827" alt="image" src="https://github.com/user-attachments/assets/55588d47-12a3-4a56-9751-a19d83f23eb1" />
+<img width="894" height="883" alt="image" src="https://github.com/user-attachments/assets/066b0613-e3d8-4911-a634-f5e983854685" />
+
+
